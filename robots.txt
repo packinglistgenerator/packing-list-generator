@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://packinglistgenerator.github.io/packing-list-generator/sitemap.xml

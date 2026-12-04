@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Free Packing List Generator — Build Your Travel Checklist in Seconds</title>
+<meta name="description" content="Create a free, printable packing list for any trip in seconds. Pick your destination, trip length and trip type — beach, business, hiking, winter and more.">
+<link rel="canonical" href="https://packinglistgenerator.github.io/packing-list-generator/"> 
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site">
+  <div class="wrap">
+    <a class="logo" href="index.html">Packing<span>List</span> Generator</a>
+    <nav class="main">
+      <a href="index.html">Home</a>
+      <a href="beach-packing-list.html">Beach</a>
+      <a href="winter-packing-list.html">Winter</a>
+      <a href="business-trip-packing-list.html">Business</a>
+      <a href="hiking-packing-list.html">Hiking</a>
+      <a href="about.html">About</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="badge-free">100% FREE</span>
+    <h1>Free Packing List Generator</h1>
+    <p class="lead">Never forget anything again. Tell us where you are going and for how long, and get a complete, printable travel checklist in seconds — free, no sign-up.</p>
+  </div>
+</section>
+
+<main class="wrap">
+  <div class="generator" id="generator">
+    <h2>Build Your Packing List</h2>
+    <p class="sub">Fill in the three fields below and click "Generate My List". Your checklist appears instantly — tick items off as you pack.</p>
+    <div class="form-grid">
+      <div class="field">
+        <label for="destination">Destination</label>
+        <input type="text" id="destination" placeholder="e.g. Dubai, Paris, Bali">
+      </div>
+      <div class="field">
+        <label for="days">Trip length (days)</label>
+        <input type="number" id="days" min="1" max="30" value="5">
+      </div>
+      <div class="field">
+        <label for="trip-type">Trip type</label>
+        <select id="trip-type">
+          <option value="beach">Beach Trip</option>
+          <option value="business">Business Trip</option>
+          <option value="hiking">Hiking Trip</option>
+          <option value="winter">Winter Trip</option>
+          <option value="family">Family Vacation</option>
+          <option value="backpacking">Backpacking Trip</option>
+          <option value="roadtrip">Road Trip</option>
+          <option value="cruise">Cruise</option>
+        </select>
+      </div>
+    </div>
+    <button class="btn" onclick="buildList()">Generate My List — Free</button>
+    <button class="btn btn-ghost" onclick="resetList()">Reset</button>
+
+    <div id="checklist-output">
+      <h3 id="list-title">Your Packing List</h3>
+      <p class="progress"><span id="list-count"></span> · <span id="progress-text">0 packed</span></p>
+      <div class="progress-bar"><div class="progress-fill" id="progress-fill"></div></div>
+      <div id="list-categories"></div>
+      <div class="pdf-row">
+        <!-- NOTE: this button links to download.html for now. When the new CPAGrip locker link arrives,
+             replace this href with the locker link. Do NOT use the Roblox locker link here. -->
+        <a class="btn" href="download.html" id="pdf-download-btn">Download / Print Checklist (PDF)</a>
+        <p class="locker-note">PDF download unlocks here — your printable checklist, ready for the suitcase.</p>
+      </div>
+    </div>
+  </div>
+
+  <section class="block">
+    <h2>Packing Lists for Every Kind of Trip</h2>
+    <p>Short on time? Start from a ready-made list for your trip type, then adjust it to fit your plans. Every list is free and printable.</p>
+    <div class="cards">
+      <div class="card"><h3><a href="beach-packing-list.html">Beach Packing List</a></h3><p>Swimwear, sunscreen, beach gear and everything a seaside holiday needs.</p></div>
+      <div class="card"><h3><a href="winter-packing-list.html">Winter Packing List</a></h3><p>Warm layers, snow gear and cold-weather essentials for winter trips.</p></div>
+      <div class="card"><h3><a href="business-trip-packing-list.html">Business Trip Packing List</a></h3><p>Sharp outfits, tech and documents for a smooth work trip.</p></div>
+      <div class="card"><h3><a href="hiking-packing-list.html">Hiking Packing List</a></h3><p>Boots, backpack, trail food and safety gear for the mountains.</p></div>
+      <div class="card"><h3><a href="family-vacation-packing-list.html">Family Vacation Packing List</a></h3><p>Kids' essentials, snacks and entertainment for a stress-free family trip.</p></div>
+      <div class="card"><h3><a href="backpacking-packing-list.html">Backpacking Packing List</a></h3><p>Light, smart and hostel-ready — pack light, travel far.</p></div>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>How It Works</h2>
+    <div class="tips">
+      <ol>
+        <li><strong>Enter your destination</strong> — city, country or resort, whatever you like.</li>
+        <li><strong>Set your trip length</strong> — the list adjusts clothing quantities to your days away.</li>
+        <li><strong>Pick your trip type</strong> — beach, business, hiking, winter and more, each with its own extras.</li>
+        <li><strong>Tick items off as you pack</strong> — the progress bar shows how close you are to done.</li>
+        <li><strong>Download the printable PDF</strong> — take your checklist to the suitcase, no phone needed.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="block">
+    <h2>Why Use a Packing List?</h2>
+    <p>Most forgotten travel items are the small ones — chargers, adapters, medicines. A written list removes the guesswork: studies of frequent travellers show that people who pack from a list forget far fewer items and pack faster. Our generator builds the list for you, so you spend the time before your trip enjoying the planning, not worrying about what you left behind.</p>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <span>© 2026 Packing List Generator — Free travel checklists for every trip.</span>
+    <span>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+      <a href="privacy-policy.html">Privacy Policy</a>
+    </span>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
